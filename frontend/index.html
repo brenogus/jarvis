@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jarvis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="logo-icon">J</div>
+    <span class="logo-text">Jarvis</span>
+  </div>
+  <div class="header-right">
+    <div class="status-dot">
+      <div class="dot" id="status-dot"></div>
+      <span id="status-text">verificando...</span>
+    </div>
+    <select id="model-select" title="Modelo de IA">
+      <option value="">carregando...</option>
+    </select>
+    <button id="clear-btn" title="Limpar conversa">limpar</button>
+  </div>
+</header>
+
+<main id="messages">
+  <div id="empty-state">
+    <div class="empty-icon">◈</div>
+    <div>Como posso ajudar?</div>
+    <div class="suggestions">
+      <button class="suggestion-btn" data-prompt="Me explique o que é machine learning">O que é machine learning?</button>
+      <button class="suggestion-btn" data-prompt="Escreva um script Python para renomear arquivos em uma pasta">Script para renomear arquivos</button>
+      <button class="suggestion-btn" data-prompt="Quais são as melhores práticas para segurança de redes Wi-Fi?">Segurança Wi-Fi</button>
+      <button class="suggestion-btn" data-prompt="Me ajude a planejar minha semana">Planejar minha semana</button>
+    </div>
+  </div>
+</main>
+
+<footer id="input-bar">
+  <div class="input-wrap">
+    <textarea id="user-input" placeholder="Mensagem..." rows="1" autocomplete="off"></textarea>
+    <button id="send-btn" title="Enviar" aria-label="Enviar mensagem">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 2L11 13"/><path d="M22 2L15 22L11 13L2 9L22 2Z"/>
+      </svg>
+    </button>
+  </div>
+  <div class="input-hint">Enter para enviar · Shift+Enter para nova linha</div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
